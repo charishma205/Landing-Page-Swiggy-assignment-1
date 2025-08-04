@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #fc8019;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: white;
+  user-select: none;
+}
+
+nav .search-container {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
+
+nav input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+}
+
+nav .nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+nav .nav-links a:hover {
+  background-color: #e46c00;
+}
+
+header {
+  text-align: center;
+  margin: 30px 0 10px;
+  font-size: 2.2em;
+  color: #fc8019;
+  font-weight: bold;
+  user-select: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.food-item {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.food-item:hover {
+  transform: scale(1.05);
+}
+
+.food-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 2px solid #fc8019;
+}
+
+.food-details {
+  padding: 15px 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.food-name {
+  font-size: 1.25em;
+  margin: 0 0 8px;
+  color: #fc8019;
+  font-weight: bold;
+}
+
+.food-desc {
+  font-size: 0.95em;
+  color: #555;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.food-price {
+  font-size: 1.1em;
+  font-weight: 700;
+  color: #333;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #777;
+  font-size: 0.9em;
+  background-color: #fc8019;
+  margin-top: 40px;
+  user-select: none;
+}
+
+@media(max-width: 600px) {
+  nav {
+    justify-content: center;
+  }
+  nav .nav-links {
+    justify-content: center;
+  }
+}
